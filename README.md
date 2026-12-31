@@ -1,15 +1,15 @@
 # Hi 👋, I'm Rafif Muhammad Anwar
 
-### Web Developer | Building Digital Products
+### Web Developer | Full-Stack Development
 
-I'm a Web Developer passionate about building modern, responsive, and user-friendly web applications.
+I'm a Web Developer focused on building modern, scalable, and user-friendly web applications. I enjoy turning ideas into functional digital products, from frontend interfaces to backend systems and database integrations.
 
-Currently exploring modern web technologies and developing digital products that solve real-world problems.
+Experienced in developing web-based products, integrating APIs, managing databases, implementing authentication, and deploying applications.
 
 - 🌍 Based in Bekasi, Indonesia
-- 💻 Focused on Web Development
+- 💻 Focused on Full-Stack Web Development
 - 🚀 Building eCukur, eMakan, and eCuci
-- 📚 Currently exploring React, Next.js, and backend development
+- ⚙️ Interested in system architecture, API integration, and digital product development
 - ✉️ Email: [rafif.muh.anwar@gmail.com](mailto:rafif.muh.anwar@gmail.com)
 
 ### Tech Stack
