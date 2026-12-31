@@ -1,3 +1,5 @@
+
+
 # Hi 👋, I'm Rafif Muhammad Anwar
 
 ### Web Developer | Full-Stack Development
@@ -8,36 +10,53 @@ Experienced in developing web-based products, integrating APIs, managing databas
 
 - 🌍 Based in Bekasi, Indonesia
 - 💻 Focused on Full-Stack Web Development
-- 🚀 Building eCukur, eMakan, and eCuci
+- 🚀 Building and developing digital products
 - ⚙️ Interested in system architecture, API integration, and digital product development
-- ✉️ Email: [rafif.muh.anwar@gmail.com](mailto:rafif.muh.anwar@gmail.com)
+- ✉️ Email: [rafif.muh.anwar@gmail.com](mailto\:rafif.muh.anwar@gmail.com)
 
 ### Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite,nodejs,express,supabase,postgres,firebase,git,github,vscode" />
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite,nodejs,express,supabase,postgres,firebase,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite,nodejs,express,supabase,postgres,firebase,git,github,vscode)" /> \</p>
 
 ### Featured Projects
 
-| Project | Description |
-|---|---|
-| **eCukur** | Digital platform for barbershop management and online booking. |
-| **eMakan** | Digital platform for food and culinary services. |
-| **eCuci** | Digital platform for laundry business management and operations. |
+| Project                               | Description                                                      | Status               |
+| ------------------------------------- | ---------------------------------------------------------------- | -------------------- |
+| [**eCukur**](https://ecukur.biz.id)   | Digital platform for barbershop management and online booking.   | ⭐ Active Development |
+| [**eMakan**](https://emakan.biz.id)   | Digital platform for food and culinary services.                 | ⭐ Active Development |
+| [**eCuci**](https://ecuci.vercel.app) | Digital platform for laundry business management and operations. | ⭐ Active Development |
 
-### GitHub Statistics
+### Currently Working On
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafifmuhanwar-lgtm&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafifmuhanwar-lgtm&layout=compact&theme=transparent&hide_border=true" />
-</p>
+- Developing and improving eCukur, eMakan, and eCuci.
+- Building scalable web applications and backend systems.
+- Exploring better ways to integrate APIs, databases, and modern web technologies.
 
 ### Connect With Me
 
-<p align="left">
-  <a href="https://github.com/rafifmuhanwar-lgtm">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/rafif-muhammad-anwar">LinkedIn</a> ·
-  <a href="https://x.com/raaapiipp_">X</a> ·
-  <a href="https://www.threads.net/@undwarr_">Threads</a>
-</p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/rafifmuhanwar-lgtm](https://github.com/rafifmuhanwar-lgtm)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/rafif-muhammad-anwar](https://www.linkedin.com/in/rafif-muhammad-anwar)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://x.com/raaapiipp\_](https://x.com/raaapiipp_)">
+&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+\<p align="left">
+&#x20; \<a href="[https://www.instagram.com/undwarr\_](https://www.instagram.com/undwarr_)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.tiktok.com/@raaapiiipp\_](https://www.tiktok.com/@raaapiiipp_)">
+&#x20;   \<img src="[https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-000000?style=for-the-badge\&logo=tiktok\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building ideas into digital experiences.\</i>
+\</p>
