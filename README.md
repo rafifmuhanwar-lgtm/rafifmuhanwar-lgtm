@@ -23,8 +23,8 @@ Experienced in developing web-based products, integrating APIs, managing databas
 
 | Project | Description | Status |
 | :--- | :--- | :---: |
-| [**eCukur ↗**](https://ecukur.biz.id) | Digital platform for barbershop management and online booking. | ⭐ Working on it |
-| [**eMakan ↗**](https://emakan.biz.id) | Digital platform for food and culinary services. | ⭐ Working on it |
+| [**eCukur ↗**](https://ecukur.biz.id) | Digital platform for barbershop management and online booking. | ⭐ Live |
+| [**eMakan ↗**](https://emakan.biz.id) | Digital platform for food and culinary services. | ⭐ Live |
 | [**eCuci ↗**](https://ecuci.vercel.app) | Digital platform for laundry business management and operations. | ⭐ Working on it |
 
 ### Currently Working On
