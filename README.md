@@ -1,7 +1,7 @@
 
 # Hi 👋, I'm Rafif Muhammad Anwar
 
-### Web Developer | Full-Stack Development
+### Web Developer | Frontend & Full-Stack
 
 I'm a Web Developer focused on building modern, scalable, and user-friendly web applications. I enjoy turning ideas into functional digital products, from frontend interfaces to backend systems and database integrations.
 
